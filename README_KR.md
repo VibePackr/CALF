@@ -88,9 +88,7 @@ CALF만으로도 사용할 수 있습니다. 영상 작업을 관리할 때는 �
 
 CALF는 무료로 사용할 수 있습니다. 코어 소스는 공개하지 않으며 오픈소스 사용권을 부여하는 제품이 아닙니다. 무단 개변조·리버스 엔지니어링·재배포는 적용되는 약관과 법률에 따라 법적 제재를 받을 수 있습니다. 확장에는 별도로 제공하는 SDK·Adapter·MCP 인터페이스를 사용하며, 각 확장 자료의 라이선스를 따릅니다. 자세한 조건은 패키지에 포함된 라이선스 문서를 확인하세요. 연결한 AI 서비스의 요금과 이용 조건은 별도입니다.
 
-## CALF
-
-> **상태 안내**: 기존 `calf.vibepackr.com` 도메인은 종료되었으며, 현재 데스크톱 IDE 및 3-Tier 서명 SDK 개발은 [`VibePakcr/CALF_CodeWorks`](https://github.com/VibePakcr/CALF_CodeWorks)([제품 쇼케이스](https://lab.vibepackr.com/codeworks/) · [VibePackr 플랫폼](https://www.vibepackr.com/))에서 이어집니다. 기존 `v1.9.26` Workbench 및 `v1.8.25` Harness 릴리스 바이너리는 [GitHub Releases](https://github.com/VibePakcr/CALF/releases)에서 계속 내려받을 수 있습니다. 구조
+## CALF 구조
 
 ![CALF 구조 — 한국어](calf-overview-kr-20261111.png)
 
