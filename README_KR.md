@@ -1,8 +1,10 @@
 # CALF
 
+> **상태 안내**: 기존 `calf.vibepackr.com` 도메인은 종료되었으며, 현재 데스크톱 IDE 및 3-Tier 서명 SDK 개발은 [`VibePakcr/CALF_CodeWorks`](https://github.com/VibePakcr/CALF_CodeWorks)([제품 쇼케이스](https://lab.vibepackr.com/codeworks/) · [VibePackr 플랫폼](https://www.vibepackr.com/))에서 이어집니다. 기존 `v1.9.26` Workbench 및 `v1.8.25` Harness 릴리스 바이너리는 [GitHub Releases](https://github.com/VibePakcr/CALF/releases)에서 계속 내려받을 수 있습니다.
+
 과거 장애의 정답·미래 자료를 분리하고 진단과 보고서를 별도 평가합니다. 가설·반례·대안을 실제 네이티브 CHECK에 결속하며, 명시적으로 등록한 이벤트로 지정 관리 작업만 재개합니다. 중복·만료 이벤트와 중단 후 불확실한 재실행을 차단합니다. 기존 기록·계약·설정과 작업별 고정 실행기를 보존합니다. [Workflow guide](WORKFLOW_HARDENING_KR.md)
 
-Under Patch 2026-11-17 · Mac의 신뢰 브로커와 별도 Linux 호스트를 연결하는 선택형 Rust 작업 위임입니다. 고정 저장소 읽기 조회·정확한 티켓·로컬 확인·일회성 권한·최소 결과를 제공합니다. 기존 기록·계약·설정·진행 작업 런타임을 보존합니다. [사용 범위](https://calf.vibepackr.com/manual/?lang=ko#operation-delegation)
+Under Patch 2026-11-17 · Mac의 신뢰 브로커와 별도 Linux 호스트를 연결하는 선택형 Rust 작업 위임입니다. 고정 저장소 읽기 조회·정확한 티켓·로컬 확인·일회성 권한·최소 결과를 제공합니다. 기존 기록·계약·설정·진행 작업 런타임을 보존합니다. [오프라인 매뉴얼](https://github.com/VibePakcr/CALF/releases/download/v1.9.26/CALF_mannual.html)
 
 Under Patch 2026-11-16 · 버전 번호 유지. 객체·공통/타입별 속성·관계의 도메인과 범위·제약 적용 시점을 [명세](ONTOLOGY_MODEL_KR.md)와 [JSON](ONTOLOGY_MODEL.json)으로 제공합니다. Rust 검증기와 필드 정의를 공유하며 모든 기록 추가 경로에서 철회 기록 재승격을 차단합니다. 기존 기록 형식·계약·설정·작업 런타임은 유지합니다.
 
@@ -12,7 +14,7 @@ AI에게 맡긴 작업이 어디까지 됐는지 확인하세요. CALF에서 요
 
 Codex·Antigravity·Claude Code와 함께 사용하는 가벼운 워크벤치입니다. Rust와 Tauri로 만들었으며 macOS·Windows·Linux에서 무료로 사용할 수 있습니다.
 
-[소개](https://calf.vibepackr.com/) · [다운로드](https://calf.vibepackr.com/#downloads) · [설치](INSTALL_KR.md) · [매뉴얼](https://calf.vibepackr.com/manual/?lang=ko) · [English](README.md)
+[CodeWorks 쇼케이스](https://lab.vibepackr.com/codeworks/) · [VibePackr](https://www.vibepackr.com/) · [다운로드](DOWNLOADS.md) · [설치](INSTALL_KR.md) · [오프라인 매뉴얼](https://github.com/VibePakcr/CALF/releases/download/v1.9.26/CALF_mannual.html) · [플랫폼 가이드](https://www.vibepackr.com/guide/) · [English](README.md)
 
 ## 온톨로지 근거 탐색
 
@@ -30,11 +32,11 @@ Harness **1.8.23** · Workbench **1.9.20**. 명시적으로 연결한 호스트 
 
 ## 처음이라면 Workbench로 시작하세요
 
-1. [내 운영체제에 맞는 Workbench](https://calf.vibepackr.com/#downloads)를 받아 새 폴더에 압축을 풉니다.
+1. [운영체제별 Workbench](https://github.com/VibePakcr/CALF/releases)(또는 [Downloads](DOWNLOADS.md))를 받아 새 폴더에 압축을 풉니다.
 2. 앱을 열고 작업 폴더와 평소 쓰던 AI를 선택합니다.
 3. 원하는 결과와 그대로 둘 것을 적습니다. 안내에 따라 프로젝트의 검사 도구가 준비됐는지 확인하고 작업을 제출합니다.
 
-[설치 안내](INSTALL_KR.md)와 [화면 매뉴얼](https://calf.vibepackr.com/manual/?lang=ko#start)에서 순서대로 따라갈 수 있습니다.
+[설치 안내](INSTALL_KR.md), [오프라인 EN/KR 매뉴얼](https://github.com/VibePakcr/CALF/releases/download/v1.9.26/CALF_mannual.html), [VibePackr 사용·설치 가이드](https://www.vibepackr.com/guide/)에서 순서대로 따라갈 수 있습니다.
 
 ![Workbench 1.9.16 첫 작업 안내](ui-macos-first-task.png)
 
@@ -86,7 +88,9 @@ CALF만으로도 사용할 수 있습니다. 영상 작업을 관리할 때는 �
 
 CALF는 무료로 사용할 수 있습니다. 코어 소스는 공개하지 않으며 오픈소스 사용권을 부여하는 제품이 아닙니다. 무단 개변조·리버스 엔지니어링·재배포는 적용되는 약관과 법률에 따라 법적 제재를 받을 수 있습니다. 확장에는 별도로 제공하는 SDK·Adapter·MCP 인터페이스를 사용하며, 각 확장 자료의 라이선스를 따릅니다. 자세한 조건은 패키지에 포함된 라이선스 문서를 확인하세요. 연결한 AI 서비스의 요금과 이용 조건은 별도입니다.
 
-## CALF 구조
+## CALF
+
+> **상태 안내**: 기존 `calf.vibepackr.com` 도메인은 종료되었으며, 현재 데스크톱 IDE 및 3-Tier 서명 SDK 개발은 [`VibePakcr/CALF_CodeWorks`](https://github.com/VibePakcr/CALF_CodeWorks)([제품 쇼케이스](https://lab.vibepackr.com/codeworks/) · [VibePackr 플랫폼](https://www.vibepackr.com/))에서 이어집니다. 기존 `v1.9.26` Workbench 및 `v1.8.25` Harness 릴리스 바이너리는 [GitHub Releases](https://github.com/VibePakcr/CALF/releases)에서 계속 내려받을 수 있습니다. 구조
 
 ![CALF 구조 — 한국어](calf-overview-kr-20261111.png)
 

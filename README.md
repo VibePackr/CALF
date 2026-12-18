@@ -1,8 +1,10 @@
 # CALF
 
+> **Status Notice**: The legacy `calf.vibepackr.com` site has been retired. Active desktop IDE and 3-tier signed SDK development continues in [`VibePakcr/CALF_CodeWorks`](https://github.com/VibePakcr/CALF_CodeWorks) ([Product Showcase](https://lab.vibepackr.com/codeworks/) · [VibePackr Platform](https://www.vibepackr.com/)). Historical `v1.9.26` Workbench and `v1.8.25` Harness release artifacts remain available on [GitHub Releases](https://github.com/VibePakcr/CALF/releases).
+
 Historical incident packets exclude answers and future evidence; scores separate diagnosis from handoff usefulness. Adversarial review binds support, counterexamples and alternatives to actual current native CHECKs. Opt-in local events resume one bound managed task, reject duplicate/stale events and retain uncertain interrupted execution for review. Existing records, contracts, settings and pinned task runtimes remain intact. [Workflow guide](WORKFLOW_HARDENING.md)
 
-Under Patch 2026-11-17 adds opt-in native operation delegation between a trusted Mac broker and a separately provisioned Linux host: a fixed repository read, exact ticket, local confirmation, single-use authority and minimal results. Existing records, contracts, settings and task runtimes are retained. [Usage and scope](https://calf.vibepackr.com/manual/?lang=en#operation-delegation)
+Under Patch 2026-11-17 adds opt-in native operation delegation between a trusted Mac broker and a separately provisioned Linux host: a fixed repository read, exact ticket, local confirmation, single-use authority and minimal results. Existing records, contracts, settings and task runtimes are retained. [Usage and scope](https://github.com/VibePakcr/CALF/releases/download/v1.9.26/CALF_mannual.html)
 
 Under Patch 2026-11-16 · version numbers retained. The [model specification](ONTOLOGY_MODEL.md) and [JSON](ONTOLOGY_MODEL.json) define objects, common/variant properties, relationship domain/range and enforcement points. Native validation and public descriptions share field definitions. Every append path rejects reviving a retracted record. Stored format, contracts, settings and task runtimes are preserved.
 
@@ -12,7 +14,7 @@ Keep track of the work you give your AI. CALF brings your request, changed files
 
 Use it with Codex, Antigravity or Claude Code. CALF is built with Rust and Tauri and is free to use on macOS, Windows and Linux.
 
-[Website](https://calf.vibepackr.com/en/) · [Download](https://calf.vibepackr.com/en/#downloads) · [Install](INSTALL.md) · [Manual](https://calf.vibepackr.com/manual/?lang=en) · [한국어](README_KR.md)
+[CodeWorks Showcase](https://lab.vibepackr.com/codeworks/) · [VibePackr](https://www.vibepackr.com/) · [Download](DOWNLOADS.md) · [Install](INSTALL.md) · [Offline Manual](https://github.com/VibePakcr/CALF/releases/download/v1.9.26/CALF_mannual.html) · [Platform Guide](https://www.vibepackr.com/guide/) · [한국어](README_KR.md)
 
 ## Ontology evidence exploration
 
@@ -30,11 +32,11 @@ Sidebar views no longer overlap underlying controls. Retained tasks use their or
 
 ## Start with Workbench
 
-1. [Download Workbench for your OS](https://calf.vibepackr.com/en/#downloads) and extract it to a new folder.
+1. [Download Workbench for your OS](https://github.com/VibePakcr/CALF/releases) (or see [Downloads](DOWNLOADS.md)) and extract it to a new folder.
 2. Open the app, choose your project folder and connect the AI you already use.
 3. Describe what you want done and what to keep unchanged. Follow the guide to check that your project tools are ready, then submit the task.
 
-The [installation guide](INSTALL.md) and [illustrated manual](https://calf.vibepackr.com/manual/?lang=en#start) walk you through each step.
+The [installation guide](INSTALL.md), [offline EN/KR manual](https://github.com/VibePakcr/CALF/releases/download/v1.9.26/CALF_mannual.html), and [VibePackr Guide](https://www.vibepackr.com/guide/) walk you through each step.
 
 ![Workbench 1.9.16 first-task guide](ui-macos-first-task.png)
 
