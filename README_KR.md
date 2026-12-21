@@ -1,6 +1,6 @@
 # CALF
 
-> **상태 안내**: 기존 `calf.vibepackr.com` 도메인은 종료되었으며, 현재 데스크톱 IDE 및 3-Tier 서명 SDK 개발은 [`VibePackr/CALF_CodeWorks`](https://github.com/VibePackr/CALF_CodeWorks)([제품 쇼케이스](https://lab.vibepackr.com/codeworks/) · [VibePackr 플랫폼](https://www.vibepackr.com/))에서 이어집니다. `v1.9.26` Workbench 및 `v1.8.27` Harness 릴리스 바이너리는 [GitHub Releases](https://github.com/VibePackr/CALF/releases)에서 내려받을 수 있습니다.
+> **상태 안내**: 기존 `calf.vibepackr.com` 도메인은 종료되었으며, 현재 데스크톱 IDE 및 3-Tier 서명 SDK 개발은 [`VibePackr/CALF_CodeWorks`](https://github.com/VibePackr/CALF_CodeWorks)([제품 쇼케이스](https://lab.vibepackr.com/codeworks/) · [VibePackr 플랫폼](https://www.vibepackr.com/))에서 이어집니다. `v1.9.26` Workbench 및 `v1.8.28` Harness 릴리스 바이너리는 [GitHub Releases](https://github.com/VibePackr/CALF/releases)에서 내려받을 수 있습니다.
 
 과거 장애의 정답·미래 자료를 분리하고 진단과 보고서를 별도 평가합니다. 가설·반례·대안을 실제 네이티브 CHECK에 결속하며, 명시적으로 등록한 이벤트로 지정 관리 작업만 재개합니다. 중복·만료 이벤트와 중단 후 불확실한 재실행을 차단합니다. 기존 기록·계약·설정과 작업별 고정 실행기를 보존합니다. [Workflow guide](WORKFLOW_HARDENING_KR.md)
 
@@ -18,7 +18,7 @@ Codex·Antigravity·Claude Code와 함께 사용하는 가벼운 워크벤치입
 
 ## 온톨로지 근거 탐색
 
-현재 안내: Harness **1.8.27** · Workbench **1.9.26** · SDK **0.2.11**.
+현재 안내: Harness **1.8.28** · Workbench **1.9.26** · SDK **0.2.11**.
 
 작업 하나의 근거 그래프, 오래된 기록 검색·페이지 이동, 주변·역참조·경로 탐색과 직접·간접 영향 후보를 읽기 전용으로 확인합니다. 기존 기록·계약·설정과 작업 실행을 보존합니다. [사용법](ONTOLOGY_GUIDE_KR.md)
 

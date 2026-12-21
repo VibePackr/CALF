@@ -1,10 +1,17 @@
-# CALF Harness 1.8.27 · Workbench 1.9.26
+# CALF Harness 1.8.28 · Workbench 1.9.26
 <!-- calf:current-release:start -->
-harness: 1.8.27
+harness: 1.8.28
 workbench: 1.9.26
 sdk: 0.2.11
+Release state: published
 Release channels: GitHub / GitLab
 <!-- calf:current-release:end -->
+
+## Harness 1.8.28 — PDD proof gate hardening, connection validation, and Windows portability
+
+Harness removes unchecked literal guards from `authority.rs` `DispatchGuards` by binding all 13 fields to actual verification witnesses (`AdmissionWitness`, lease, lock-watch, and confirmation results), aligns `terminal_state_kind` to require `dispatched`, propagates `LockWatch::unchanged()` failures to `lease.revoked`, and adds `no_link` checks on `.claimed` and `.terminal.json` files. `check_profiles.rs` and `proofs/run_proofs.py` reject SMT2 `(exit)`, unauthorized `(echo ...)`, missing `(check-sat)`, non-empty `stderr`, and mixed mutant results, and verify `SANITY:` satisfiability checks alongside the new `proofs/check_profiles_invariants.smt2` model. `proofs/correspondence_manifest.json` pins SHA-256 `fileHashes` for `proof_kernel.rs` and all 7 `.smt2` files and expands source-anchor bindings from 12 to 17; `proof_gate_validate.py` removes untrusted `<repo>/proofs/run_proofs.py` execution, enforces `requireCorrespondence`, `fileHashes`, and `matched_proofs`, synchronizes `outcome` with `status`, and supports `--diff` combined with `--files`.
+
+`calf task connect` and `calf doctor` validate `config["kind"]` on `use`, enforce `ai::valid_model_name` on `codex` and `ai::valid_account` on `openai`, verify absolute non-symlink regular `helper` paths, reject single-dash flags as positional arguments, use read-only `work_home::locate()` for `status`/`list`, and protect `api("connection")` with `WriterLock` and `api("reconcile")` with `WriteLease`. `reconcile.rs` normalizes Windows path separators and rejects duplicate/empty IDs and non-boolean `ok` values. Windows portability fixes switch `contract_parity.rs` to `sha2::Sha256`, restore `TEMP`/`TMP`/`PATHEXT`/`WINDIR` in `SAFE_CHILD_ENV`, prefer `.exe` in `evidence.rs` and `proof_gate_validate.py`, and add `Release state: published` metadata consistency. Workbench 1.9.26 and SDK 0.2.11 are unchanged.
 
 ## Harness 1.8.27 — multi-provider connection CLI and doctor checks
 

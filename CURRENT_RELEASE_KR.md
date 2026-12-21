@@ -1,10 +1,17 @@
-# CALF Harness 1.8.27 · Workbench 1.9.26
+# CALF Harness 1.8.28 · Workbench 1.9.26
 <!-- calf:current-release:start -->
-harness: 1.8.27
+harness: 1.8.28
 workbench: 1.9.26
 sdk: 0.2.11
+Release state: published
 Release channels: GitHub / GitLab
 <!-- calf:current-release:end -->
+
+## Harness 1.8.28 — PDD 증명 게이트 강화, 연결 검증 보완 및 Windows 이식성 수정
+
+Harness `authority.rs`의 `DispatchGuards` 13개 필드에서 미검증 리터럴 `true` 대입을 제거하고 실제 검증 결과(`AdmissionWitness`, lease, lock-watch, confirmation)를 바인딩했습니다. `terminal_state_kind`가 `dispatched`를 필수로 요구하도록 정합화하고, `LockWatch::unchanged()` 실패를 `lease.revoked`에 전파하며 `.claimed`/`.terminal.json`에 `no_link` 검사를 추가했습니다. `check_profiles.rs`와 `proofs/run_proofs.py`는 SMT2 `(exit)`, 미허가 `(echo ...)`, `(check-sat)` 0건, 비어 있지 않은 `stderr`, 혼합 변이 결과를 fail-closed로 거부하며, 신규 `proofs/check_profiles_invariants.smt2`와 `SANITY:` 충족 가능성 검사를 실행합니다. `proofs/correspondence_manifest.json`은 `proof_kernel.rs`와 `.smt2` 7개 파일의 SHA-256 `fileHashes`를 고정하고 소스 앵커를 12개에서 17개로 확대했습니다. `proof_gate_validate.py`는 비신뢰 `<repo>/proofs/run_proofs.py` 실행 폴백을 제거하고 `requireCorrespondence`, `fileHashes`, `matched_proofs` 검증, `status`/`outcome` 동기화, `--diff`와 `--files` 병용을 적용했습니다.
+
+`calf task connect`와 `calf doctor`는 `use` 시 `config["kind"]` 일치 여부, `codex`의 `ai::valid_model_name`, `openai`의 `ai::valid_account`, 절대 경로·비심볼릭링크·일반 파일 `helper` 여부를 검증하고, 단일 대시 플래그의 위치 인자 흡수를 차단했습니다. `status`/`list`는 읽기 전용 `work_home::locate()`를 사용하며, `api("connection")`에 `WriterLock`, `api("reconcile")`에 `WriteLease`를 적용했습니다. `reconcile.rs`는 Windows 경로 구분자를 정규화하고 중복·빈 `id`와 비불리언 `ok` 값을 거부합니다. Windows 이식성으로 `contract_parity.rs`의 `sha2::Sha256` 전환, `SAFE_CHILD_ENV`의 `TEMP`/`TMP`/`PATHEXT`/`WINDIR` 복원, `evidence.rs`와 `proof_gate_validate.py`의 `.exe` 우선 탐색을 적용했으며 `CURRENT_RELEASE*.md`에 `Release state: published` 메타데이터를 유지합니다. Workbench 1.9.26과 SDK 0.2.11은 변경하지 않았습니다.
 
 ## Harness 1.8.27 — 다중 AI 연결 CLI 전환과 doctor 판정 교정
 

@@ -9,7 +9,7 @@ Start with **Workbench** on the [OS download page](https://calf.vibepackr.com/en
 | Product | macOS ARM64 | Windows x64 | Linux x64 |
 | --- | --- | --- | --- |
 | Workbench 1.9.26 | [macos](https://github.com/VibePackr/CALF/releases/download/v1.9.26/CALF-Workbench-1.9.26-macos-arm64.zip) | [windows](https://github.com/VibePackr/CALF/releases/download/v1.9.26/CALF-Workbench-1.9.26-windows-x86_64.zip) | [linux](https://github.com/VibePackr/CALF/releases/download/v1.9.26/CALF-Workbench-1.9.26-linux-x86_64.tar.gz) |
-| Harness 1.8.27 | [macos](https://github.com/VibePackr/CALF/releases/download/v1.8.27/CALF-Harness-1.8.27-macos-arm64.zip) | [windows](https://github.com/VibePackr/CALF/releases/download/v1.8.27/CALF-Harness-1.8.27-windows-x86_64.zip) | [linux](https://github.com/VibePackr/CALF/releases/download/v1.8.27/CALF-Harness-1.8.27-linux-x86_64.tar.gz) |
+| Harness 1.8.28 | [macos](https://github.com/VibePackr/CALF/releases/download/v1.8.28/CALF-Harness-1.8.28-macos-arm64.zip) | [windows](https://github.com/VibePackr/CALF/releases/download/v1.8.28/CALF-Harness-1.8.28-windows-x86_64.zip) | [linux](https://github.com/VibePackr/CALF/releases/download/v1.8.28/CALF-Harness-1.8.28-linux-x86_64.tar.gz) |
 
 [SDK 0.2.11](https://github.com/VibePackr/CALF/releases/tag/sdk-v0.2.11) · [GitHub releases](https://github.com/VibePackr/CALF/releases) · [GitLab releases](https://gitlab.com/vibepackr-group/CALF/-/releases)
 
