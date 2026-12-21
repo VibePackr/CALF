@@ -1,19 +1,18 @@
-# CALF Workbench 첫 작업
+# Harness에서 첫 작업 시작하기
 
-[설치](INSTALL_KR.md) · [화면 안내](UI_GUIDE_KR.md) · [English](FIRST_TASK.md)
+[설치](INSTALL_KR.md) · [매뉴얼](MANUAL.md) · [English](FIRST_TASK.md)
 
-1. **Choose workspace**로 작업 폴더 하나를 선택합니다.
-2. **Connect AI**에서 기존 계정과 실행 환경을 연결합니다. 연결 선택 저장과 실제 인증·실행 승인은 구분합니다.
-3. **Start a task**를 펼쳐 현재 준비 상태와 다음 안내를 확인합니다. 원하는 결과·유지할 내용·확인 방법을 적으세요. **Use a request outline**은 빈 초안 작성에 도움을 주며 기존 입력을 덮어쓰거나 제출하지 않습니다.
-4. **Check setup**으로 프로젝트의 지원 검사를 확인하고 초안을 검토한 다음 **Submit**을 누릅니다. 검사 발견은 실행·통과를 뜻하지 않습니다.
-5. **Result summary**에서 **Current**, **Recorded**, **Next**를 확인하고 Diff·Evidence를 검토합니다. 파일이나 검사 환경이 바뀌면 이전 성공과 현재 판정이 달라질 수 있습니다.
+1. [호스트 연결 안내](HOST_CONNECTIONS_KR.md)에 따라 에이전트를 연결하고 테스트가 동작하는 작은 프로젝트에서 새 세션을 시작합니다. Codex는 `/hooks`로 훅 명령을 먼저 승인합니다.
+2. 에이전트에 작은 작업을 맡깁니다. 원하는 결과와 변경 범위, 실행할 프로젝트 검사를 함께 지정합니다.
+3. 변경 내용과 기록된 검증 결과를 확인합니다. 다른 도구에서 기록을 조회하려면 [작업 프로토콜](WORK_PROTOCOL_KR.md) 또는 [SDK 작업 예제](sdk/examples/tasks.py)를 참고합니다.
 
-![실제 Workbench 1.9.16 첫 작업 안내](ui-macos-first-task.png)
+터미널에서 직접 작업을 실행하려면 지원 프로바이더(`antigravity`, `codex`, `local`, `openai`) 중 하나를 연결하고 `calf doctor`로 점검한 뒤 작업을 실행합니다.
 
-요청문은 한글 등 CJK 입력을 지원합니다. Light/Dark와 모니터 접기는 화면만 바꾸며 초안과 작업 계약을 유지합니다. 사진은 별도 예제 기록에서 실제 실행한 창이며 AI 작업을 제출한 증거는 아닙니다.
+```sh
+./calf task connect antigravity   # 또는 codex, local ..., openai ...
+./calf doctor /absolute/project
+./calf task run /absolute/project "Fix the invoice rounding bug and run the project tests"
+./calf task list
+```
 
-지원되는 기존 프로젝트 검사와 실행 도구가 필요합니다. CALF는 합격 기준이나 승인 권한을 화면 안내만으로 추가하지 않습니다. 기존 기록 전체·계약·설정·이전 작업의 런타임을 보존하세요.
-
-## 자꾸 덧붙이는 요청이 있다면
-
-작업을 두 번 이상 하면서 같은 수정 사항을 남겼다면 다음 초안에서 직접 꺼내 쓸 수 있습니다. [수정 제안 사용법](REQUEST_GUIDANCE_KR.md)을 참고하세요.
+OpenAI API 키는 명령행 인자 대신 `calf ai-key` 표준 입력 JSON으로 OS Keychain에 저장합니다([MANUAL.md](MANUAL.md) 참고). Windows PowerShell에서는 `./calf` 대신 `.\calf.exe`를 사용합니다.

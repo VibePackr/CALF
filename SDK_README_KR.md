@@ -19,7 +19,7 @@ Universal Work v1은 작업 계약을 고정하고 검사한 파일 버전과 �
 
 OS별 실행 파일·SDK·MCP 검증 결과는 압축 파일의 `VERIFICATION.json`에 있습니다. 합성 작업과 실제 로컬 프로세스로 검사하며 AI 실서비스 호출이나 모든 배포판 지원을 주장하지 않습니다.
 
-[SDK 0.2.11 다운로드](https://github.com/VibePakcr/CALF/releases/tag/sdk-v0.2.11). 하나의 공용 소스 압축 파일에 SDK·영문/한글 안내·영문/한글 프로토콜·예제·검사 실행기가 포함됩니다. 해당 OS의 CALF 네이티브 릴리즈는 별도로 설치합니다. SDK 압축 파일에 코어 런타임은 포함하지 않습니다.
+[SDK 0.2.11 다운로드](https://github.com/VibePackr/CALF/releases/tag/sdk-v0.2.11). 하나의 공용 소스 압축 파일에 SDK·영문/한글 안내·영문/한글 프로토콜·예제·검사 실행기가 포함됩니다. 해당 OS의 CALF 네이티브 릴리즈는 별도로 설치합니다. SDK 압축 파일에 코어 런타임은 포함하지 않습니다.
 
 ## 시작하기
 
@@ -153,7 +153,7 @@ CALF 1.8.7 / 1.9.2는 Node 24 이상 내장 node:test 프로파일을 지원합�
 
 ## Claude 연결 키트 (0.2.4)
 
-호스트 훅 처리와 연결 설정을 Rust 코어로 통합했습니다. Claude 이벤트 9개, 배치 결과 연결, 등록 검사 영수증, 버전별 설치를 macOS·Windows·Linux의 합성 작업으로 검증했습니다. Windows·Linux의 실제 Claude 앱 새 세션 검증을 뜻하지는 않습니다. Python·Node는 선택적으로 쓰는 얇은 SDK 클라이언트로 남깁니다. [호스트 설정](hosts/README_KR.md) · [Claude 승인·상태](hosts/claude/README_KR.md).
+호스트 훅 처리와 연결 설정을 Rust 코어로 통합했습니다. Claude 이벤트 9개, 배치 결과 연결, 등록 검사 영수증, 버전별 설치를 macOS·Windows·Linux의 합성 작업으로 검증했습니다. Windows·Linux의 실제 Claude 앱 새 세션 검증을 뜻하지는 않습니다. Python·Node는 선택적으로 쓰는 얇은 SDK 클라이언트로 남깁니다. [호스트 설정](hosts/README_KR.md).
 
 ## MCP 도구 정책 연결 (0.2.7)
 
