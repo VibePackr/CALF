@@ -1,10 +1,16 @@
-# CALF Harness 1.8.26 · Workbench 1.9.26
+# CALF Harness 1.8.27 · Workbench 1.9.26
 <!-- calf:current-release:start -->
-harness: 1.8.26
+harness: 1.8.27
 workbench: 1.9.26
 sdk: 0.2.11
 Release channels: GitHub / GitLab
 <!-- calf:current-release:end -->
+
+## Harness 1.8.27 — 다중 AI 연결 CLI 전환과 doctor 판정 교정
+
+Harness의 `calf task connect` 명령을 확장해 CLI에서 `codex`, `antigravity`, `local`, `openai` 프로필을 조회·설정·전환할 수 있습니다(`status`, `list`, `use <kind> [--verify]`, `codex [EXECUTABLE] [--model MODEL]`, `antigravity [EXECUTABLE] [--model MODEL]`, `local <ollama|openai-chat> <ENDPOINT> <MODEL> [OUTPUT_TOKENS] [--no-probe]`, `openai <MODEL> [ACCOUNT] [--no-probe]`). `use` 전환 시 누락되거나 변경된 `helper` 경로를 현재 물리 `calf` 실행 파일로 복구하며, `--verify` 옵션은 실제 연결 확인과 `antigravity` SHA-256 갱신을 수행합니다.
+
+`calf doctor`는 공통 `connection_configured` 함수를 사용해 `ai_local::validate` 기준 유효한 루프백 `local` 연결을 `configured`로 판정하며, `antigravity` 실행 파일 해시 검사 상한을 128 MiB에서 512 MiB(`EXECUTABLE_LIMIT`)로 교정해 현재 `agy` 바이너리를 정상 검증합니다. API 키는 기존과 동일하게 OS Keychain(`calf ai-key`)에만 보관합니다. Workbench 1.9.26과 SDK 0.2.11은 변경하지 않았습니다.
 
 ## Harness 1.8.26 — opt-in Z3 SMT 검사 프로필과 Kani Rust MIR 커널
 
@@ -138,7 +144,7 @@ Harness **1.8.20** · Workbench **1.9.17** · SDK **0.2.11** 유지.
 
 하네스 **1.8.19** · 워크벤치 **1.9.16** · SDK **0.2.11**(변경 없음)입니다.
 
-취소·일시 정지 요청 뒤에도 미해결 작업을 표시하고, 런타임·검사 근거를 확인할 수 없으면 상태 불명으로 알립니다. 제한된 조회에서 거짓 정상 표시를 방지합니다. [주의 목록 변경](WORK_ATTENTION_HARDENING_KR.md). 별도 [CALF Connect](https://github.com/VibePakcr/CALF-Extensions/tree/main/ide-connect)는 네 IDE에서 Workbench 실행과 읽기 전용 조회를 제공합니다. [실제 화면 매뉴얼](https://github.com/VibePakcr/CALF-Extensions/blob/main/ide-connect/MANUAL_KR.md)에서 세 OS의 연결 과정을 확인하세요.
+취소·일시 정지 요청 뒤에도 미해결 작업을 표시하고, 런타임·검사 근거를 확인할 수 없으면 상태 불명으로 알립니다. 제한된 조회에서 거짓 정상 표시를 방지합니다. [주의 목록 변경](WORK_ATTENTION_HARDENING_KR.md). 별도 [CALF Connect](https://github.com/VibePackr/CALF-Extensions/tree/main/ide-connect)는 네 IDE에서 Workbench 실행과 읽기 전용 조회를 제공합니다. [실제 화면 매뉴얼](https://github.com/VibePackr/CALF-Extensions/blob/main/ide-connect/MANUAL_KR.md)에서 세 OS의 연결 과정을 확인하세요.
 
 ## 이전 배포: 공학 지식 참조
 
@@ -152,7 +158,7 @@ Windows와 Debian에서 합성 제공자를 이용한 가져오기·재개·수�
 ## 이전 공개 배포본
 
 
-이 문서는 하네스 1.8.17 · 워크벤치 1.9.13 · SDK 0.2.10을 설명합니다. 공개 릴리즈와 현재 설치 버전은 별도로 확인해야 합니다. 배포본은 [최신 공개 릴리즈](https://github.com/VibePakcr/CALF/releases/latest)에서 받으세요.
+이 문서는 하네스 1.8.17 · 워크벤치 1.9.13 · SDK 0.2.10을 설명합니다. 공개 릴리즈와 현재 설치 버전은 별도로 확인해야 합니다. 배포본은 [최신 공개 릴리즈](https://github.com/VibePackr/CALF/releases/latest)에서 받으세요.
 
 CALF는 독립적으로 무료로 사용할 수 있습니다. 연결한 AI 서비스의 계정·요금·승인 규칙은 그대로 적용됩니다. VibePackr 연동은 선택 사항이며, 조직 계정을 요구하거나 작업 이력을 자동 전송하지 않습니다.
 

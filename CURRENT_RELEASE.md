@@ -1,10 +1,16 @@
-# CALF Harness 1.8.26 · Workbench 1.9.26
+# CALF Harness 1.8.27 · Workbench 1.9.26
 <!-- calf:current-release:start -->
-harness: 1.8.26
+harness: 1.8.27
 workbench: 1.9.26
 sdk: 0.2.11
 Release channels: GitHub / GitLab
 <!-- calf:current-release:end -->
+
+## Harness 1.8.27 — multi-provider connection CLI and doctor checks
+
+Harness expands `calf task connect` to inspect, configure, and switch between `codex`, `antigravity`, `local`, and `openai` profiles directly from the CLI (`status`, `list`, `use <kind> [--verify]`, `codex [EXECUTABLE] [--model MODEL]`, `antigravity [EXECUTABLE] [--model MODEL]`, `local <ollama|openai-chat> <ENDPOINT> <MODEL> [OUTPUT_TOKENS] [--no-probe]`, `openai <MODEL> [ACCOUNT] [--no-probe]`). Switching with `use` repairs stale or missing `helper` paths to the current physical `calf` executable, and `--verify` probes the provider and refreshes pinned `antigravity` SHA-256 metadata.
+
+`calf doctor` now reuses shared `connection_configured` logic that recognizes valid loopback `local` connections via `ai_local::validate`, and raises the `antigravity` executable SHA-256 verification limit from 128 MiB to 512 MiB (`EXECUTABLE_LIMIT`) so current `agy` binaries validate cleanly. API keys remain in the OS Keychain (`calf ai-key`). Workbench 1.9.26 and SDK 0.2.11 are unchanged.
 
 ## Harness 1.8.26 — opt-in Z3 SMT proof profile and Kani Rust MIR kernel
 
@@ -138,7 +144,7 @@ Built-in references work immediately. One folder choice checks, indexes and conn
 
 Harness **1.8.19** · Workbench **1.9.16** · SDK **0.2.11** (unchanged).
 
-Work attention now keeps unresolved effects visible after cancel/pause requests, reports missing runtime/evidence as unknown and bounds observation without returning a false all-clear. [Attention changes](WORK_ATTENTION_HARDENING.md). The optional [CALF Connect](https://github.com/VibePakcr/CALF-Extensions/tree/main/ide-connect) opens Workbench and reads attention from four IDEs; its [manual](https://github.com/VibePakcr/CALF-Extensions/blob/main/ide-connect/MANUAL.md) contains actual screens across three operating systems.
+Work attention now keeps unresolved effects visible after cancel/pause requests, reports missing runtime/evidence as unknown and bounds observation without returning a false all-clear. [Attention changes](WORK_ATTENTION_HARDENING.md). The optional [CALF Connect](https://github.com/VibePackr/CALF-Extensions/tree/main/ide-connect) opens Workbench and reads attention from four IDEs; its [manual](https://github.com/VibePackr/CALF-Extensions/blob/main/ide-connect/MANUAL.md) contains actual screens across three operating systems.
 
 ## Previous release: engineering references
 
@@ -152,7 +158,7 @@ Windows and Debian passed actual import, resume, repair and independent checks w
 ## Previous published release
 
 
-This guide covers Harness 1.8.17, Workbench 1.9.14 and SDK 0.2.10. Verify the published release and your installed version separately. Use the [latest public release](https://github.com/VibePakcr/CALF/releases/latest) for the current distributed version.
+This guide covers Harness 1.8.17, Workbench 1.9.14 and SDK 0.2.10. Verify the published release and your installed version separately. Use the [latest public release](https://github.com/VibePackr/CALF/releases/latest) for the current distributed version.
 
 CALF remains free to use on its own. Connected AI services keep their own accounts, fees and approval rules. VibePackr is optional; CALF does not require an organisation account or upload your history in the background.
 

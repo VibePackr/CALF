@@ -9,9 +9,9 @@ Start with **Workbench** on the [OS download page](https://calf.vibepackr.com/en
 | Product | macOS ARM64 | Windows x64 | Linux x64 |
 | --- | --- | --- | --- |
 | Workbench 1.9.26 | [macos](https://github.com/VibePackr/CALF/releases/download/v1.9.26/CALF-Workbench-1.9.26-macos-arm64.zip) | [windows](https://github.com/VibePackr/CALF/releases/download/v1.9.26/CALF-Workbench-1.9.26-windows-x86_64.zip) | [linux](https://github.com/VibePackr/CALF/releases/download/v1.9.26/CALF-Workbench-1.9.26-linux-x86_64.tar.gz) |
-| Harness 1.8.26 | [macos](https://github.com/VibePackr/CALF/releases/download/v1.8.26/CALF-Harness-1.8.26-macos-arm64.zip) | [windows](https://github.com/VibePackr/CALF/releases/download/v1.8.26/CALF-Harness-1.8.26-windows-x86_64.zip) | [linux](https://github.com/VibePackr/CALF/releases/download/v1.8.26/CALF-Harness-1.8.26-linux-x86_64.tar.gz) |
+| Harness 1.8.27 | [macos](https://github.com/VibePackr/CALF/releases/download/v1.8.27/CALF-Harness-1.8.27-macos-arm64.zip) | [windows](https://github.com/VibePackr/CALF/releases/download/v1.8.27/CALF-Harness-1.8.27-windows-x86_64.zip) | [linux](https://github.com/VibePackr/CALF/releases/download/v1.8.27/CALF-Harness-1.8.27-linux-x86_64.tar.gz) |
 
-[SDK 0.2.11](https://github.com/VibePakcr/CALF/releases/tag/sdk-v0.2.11) · [GitHub releases](https://github.com/VibePakcr/CALF/releases) · [GitLab releases](https://gitlab.com/vibepackr-group/CALF/-/releases)
+[SDK 0.2.11](https://github.com/VibePackr/CALF/releases/tag/sdk-v0.2.11) · [GitHub releases](https://github.com/VibePackr/CALF/releases) · [GitLab releases](https://gitlab.com/vibepackr-group/CALF/-/releases)
 
 받은 파일의 SHA-256을 해당 릴리즈의 `SHA256SUMS`와 비교하세요. 새 폴더에 압축을 풀고, 기존 기록·계약·설정과 이전 작업의 런타임은 유지합니다. 운영체제별 준비 사항은 [설치 안내](INSTALL_KR.md)를 확인하세요.
 
