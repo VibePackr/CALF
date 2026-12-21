@@ -1,10 +1,18 @@
-# CALF Harness 1.8.25 · Workbench 1.9.26
+# CALF Harness 1.8.26 · Workbench 1.9.26
 <!-- calf:current-release:start -->
-harness: 1.8.25
+harness: 1.8.26
 workbench: 1.9.26
 sdk: 0.2.11
 Release channels: GitHub / GitLab
 <!-- calf:current-release:end -->
+
+## Harness 1.8.26 — opt-in Z3 SMT 검사 프로필과 Kani Rust MIR 커널
+
+Harness에 opt-in `schema: 4` / `kind: "z3-smt"` 검사 프로필(`calf check-discover <workspace> --proofs-only` / `--with-proofs`, `calf check-profile`)을 추가했습니다. 외부 `z3`는 런타임 크레이트 의존성을 추가하지 않고 `path`, `resolvedPath`, `sha256`, `z3Version`을 고정하며, 미설치 또는 해시 변경 시 fail-closed로 거부합니다.
+
+정규화된 검사 보고서와 `statusView.checks` 행에 `calf.evidence-boundary.v1` 분류(`PROVED`, `TESTED`, `UNVERIFIED` 및 `proved`/`tested`/`assumed`)를 포함합니다. 고위험 핵심 경로(`authority.rs`, `reconcile.rs`, `check_profiles.rs`)는 외부 의존성이 없는 `proof_kernel`을 직접 호출하며, Kani Rust MIR 하네스 11종(`CBMC 6.11.0`, `CaDiCaL 3.0.0`), Z3 SMT-LIB2 불변식 모델 및 음성 변이 4종, 소스 앵커 SHA-256 대응 바인딩 12종으로 검증합니다.
+
+선택적 PDD 게이트(`proof_gate_validate.py`, `intent-guard.mjs`)는 고위험 모듈이나 정형 명세가 변경될 때만 정형 검증을 실행하며, UI·문서·패키징 변경은 기존 TDD/런타임 검사로 유지합니다. 기존 기록·계약·설정·작업별 고정 런타임을 보존합니다. Workbench 1.9.26과 SDK 0.2.11은 변경하지 않았습니다.
 
 ## Workbench 1.9.26 — 작업 공간 확보와 근거 그래프 조작
 

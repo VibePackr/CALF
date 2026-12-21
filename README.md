@@ -1,6 +1,6 @@
 # CALF
 
-> **Status Notice**: The legacy `calf.vibepackr.com` site has been retired. Active desktop IDE and 3-tier signed SDK development continues in [`VibePakcr/CALF_CodeWorks`](https://github.com/VibePakcr/CALF_CodeWorks) ([Product Showcase](https://lab.vibepackr.com/codeworks/) · [VibePackr Platform](https://www.vibepackr.com/)). Historical `v1.9.26` Workbench and `v1.8.25` Harness release artifacts remain available on [GitHub Releases](https://github.com/VibePakcr/CALF/releases).
+> **Status Notice**: The legacy `calf.vibepackr.com` site has been retired. Active desktop IDE and 3-tier signed SDK development continues in [`VibePackr/CALF_CodeWorks`](https://github.com/VibePackr/CALF_CodeWorks) ([Product Showcase](https://lab.vibepackr.com/codeworks/) · [VibePackr Platform](https://www.vibepackr.com/)). Release artifacts (`v1.9.26` Workbench and `v1.8.26` Harness) remain available on [GitHub Releases](https://github.com/VibePackr/CALF/releases).
 
 Historical incident packets exclude answers and future evidence; scores separate diagnosis from handoff usefulness. Adversarial review binds support, counterexamples and alternatives to actual current native CHECKs. Opt-in local events resume one bound managed task, reject duplicate/stale events and retain uncertain interrupted execution for review. Existing records, contracts, settings and pinned task runtimes remain intact. [Workflow guide](WORKFLOW_HARDENING.md)
 
@@ -18,7 +18,7 @@ Use it with Codex, Antigravity or Claude Code. CALF is built with Rust and Tauri
 
 ## Ontology evidence exploration
 
-Current guide: Harness **1.8.25** · Workbench **1.9.26** · SDK **0.2.11**.
+Current guide: Harness **1.8.26** · Workbench **1.9.26** · SDK **0.2.11**.
 
 Read-only task evidence graphs, historical search and paging, reference navigation, and direct/indirect impact explanations. Existing records, contracts, settings and task execution are preserved. [Guide](ONTOLOGY_GUIDE.md)
 

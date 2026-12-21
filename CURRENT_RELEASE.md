@@ -1,10 +1,18 @@
-# CALF Harness 1.8.25 · Workbench 1.9.26
+# CALF Harness 1.8.26 · Workbench 1.9.26
 <!-- calf:current-release:start -->
-harness: 1.8.25
+harness: 1.8.26
 workbench: 1.9.26
 sdk: 0.2.11
 Release channels: GitHub / GitLab
 <!-- calf:current-release:end -->
+
+## Harness 1.8.26 — opt-in Z3 SMT proof profile and Kani Rust MIR kernel
+
+Harness adds an opt-in `schema: 4` / `kind: "z3-smt"` check profile (`calf check-discover <workspace> --proofs-only` / `--with-proofs` and `calf check-profile`). External `z3` is pinned by path, resolved path, SHA-256, and version without adding runtime crate dependencies. Missing or modified solver binaries fail closed.
+
+Normalized check reports and `statusView.checks` rows include `calf.evidence-boundary.v1`, separating `PROVED`, `TESTED`, and `UNVERIFIED` classifications with explicit `proved`, `tested`, and `assumed` boundaries. High-risk modules (`authority.rs`, `reconcile.rs`, `check_profiles.rs`) call a zero-dependency `proof_kernel` verified by 11 Kani Rust MIR harnesses (`CBMC 6.11.0`, `CaDiCaL 3.0.0`), alongside Z3 SMT-LIB2 invariant proofs, 4 negative mutants, and 12 SHA-256 source-anchor correspondence bindings.
+
+The selective PDD proof gate (`proof_gate_validate.py` and `intent-guard.mjs`) runs formal checks only when high-risk modules or proof specs change; UI, documentation, and packaging changes remain on TDD/runtime checks. Existing records, contracts, settings, and pinned task runtimes are preserved. Workbench 1.9.26 and SDK 0.2.11 are unchanged.
 
 ## Workbench 1.9.26 — usable task space and interactive evidence graphs
 
