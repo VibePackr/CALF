@@ -2,7 +2,7 @@
 
 [한국어](README_KR.md) · [Manual](../MANUAL.md)
 
-Harness **1.8.28** (compatible with native core `1.8.15+`) supervises one agent in Codex, Antigravity, or local Claude Code. Accounts, models, command permissions, and unrelated hooks remain with each host. No additional model, daemon, or local LLM is required.
+Harness **1.8.29** (compatible with native core `1.8.15+`) supervises one agent in Codex, Antigravity, or local Claude Code. Accounts, models, command permissions, and unrelated hooks remain with each host. No additional model, daemon, or local LLM is required.
 
 ## Codex and Antigravity
 
@@ -20,9 +20,9 @@ The lifecycle adapter and versioned setup/update/recovery are Rust commands in t
 
 ```sh
 /absolute/calf install --root /absolute/native-calf --no-hooks
-/absolute/calf host prepare --root /absolute/claude-kit --revision 1.8.28-hosts.1 --core /absolute/calf --config /absolute/native-calf/config.json
+/absolute/calf host prepare --root /absolute/claude-kit --revision 1.8.29-hosts.1 --core /absolute/calf --config /absolute/native-calf/config.json
 /absolute/calf host inspect --settings /absolute/claude/settings.json
-/absolute/calf host apply --root /absolute/claude-kit --revision 1.8.28-hosts.1 --settings /absolute/claude/settings.json --expected-sha256 HASH_FROM_INSPECT
+/absolute/calf host apply --root /absolute/claude-kit --revision 1.8.29-hosts.1 --settings /absolute/claude/settings.json --expected-sha256 HASH_FROM_INSPECT
 ```
 
 Use physical absolute paths and run `prepare` with that exact selected core executable. For a durable installation, use the versioned binary returned by `install` for subsequent commands. A new revision is stored beside earlier revisions. `apply` backs up the exact original settings and retains permissions, MCP entries, and unrelated hooks. It refuses an unmanaged existing CALF route; migration of such a route needs an explicit comparison, not a second installation over it. Restart the Claude Code session after selecting an updated connection.

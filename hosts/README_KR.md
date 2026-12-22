@@ -2,7 +2,7 @@
 
 [English](README.md) · [매뉴얼](../MANUAL.md)
 
-Harness **1.8.28**(`1.8.15+` 네이티브 코어 호환)은 Codex, Antigravity, 로컬 Claude Code에서 에이전트 하나의 작업을 감독합니다. 계정·모델·명령 승인·무관한 훅은 각 호스트가 계속 관리합니다. 추가 모델·데몬·로컬 LLM은 필요하지 않습니다.
+Harness **1.8.29**(`1.8.15+` 네이티브 코어 호환)은 Codex, Antigravity, 로컬 Claude Code에서 에이전트 하나의 작업을 감독합니다. 계정·모델·명령 승인·무관한 훅은 각 호스트가 계속 관리합니다. 추가 모델·데몬·로컬 LLM은 필요하지 않습니다.
 
 ## Codex와 Antigravity
 
@@ -20,9 +20,9 @@ Codex와 Antigravity는 `calf install`과 기존 네이티브 훅을 사용합�
 
 ```sh
 /absolute/calf install --root /absolute/native-calf --no-hooks
-/absolute/calf host prepare --root /absolute/claude-kit --revision 1.8.28-hosts.1 --core /absolute/calf --config /absolute/native-calf/config.json
+/absolute/calf host prepare --root /absolute/claude-kit --revision 1.8.29-hosts.1 --core /absolute/calf --config /absolute/native-calf/config.json
 /absolute/calf host inspect --settings /absolute/claude/settings.json
-/absolute/calf host apply --root /absolute/claude-kit --revision 1.8.28-hosts.1 --settings /absolute/claude/settings.json --expected-sha256 HASH_FROM_INSPECT
+/absolute/calf host apply --root /absolute/claude-kit --revision 1.8.29-hosts.1 --settings /absolute/claude/settings.json --expected-sha256 HASH_FROM_INSPECT
 ```
 
 실제 위치의 절대 경로를 사용하고, `prepare`의 코어 경로는 현재 실행한 코어와 일치해야 합니다. 설치 후 계속 사용할 때는 `install`이 반환한 버전별 실행 파일로 후속 명령을 실행하세요. 새 연결 버전은 이전 버전 옆에 저장합니다. `apply`는 설정 원본을 백업하고 권한·MCP 항목·무관한 훅을 보존합니다. 관리 대상으로 등록되지 않은 기존 CALF 연결이 있으면 중단하므로, 그 위에 새 연결을 추가하지 말고 차이를 먼저 확인하세요. 연결을 업데이트한 뒤에는 새 Claude Code 세션을 시작해야 합니다.

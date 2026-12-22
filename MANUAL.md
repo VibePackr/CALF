@@ -1,8 +1,8 @@
-# CALF Harness 1.8.28 Manual · 사용 안내
+# CALF Harness 1.8.29 Manual · 사용 안내
 
-This manual documents CALF Harness **1.8.28** and the manual steps required after installation, upgrades, host hook updates, provider switching, and optional formal proof checks.
+This manual documents CALF Harness **1.8.29** and the manual steps required after installation, upgrades, host hook updates, provider switching, and optional formal proof checks.
 
-이 매뉴얼은 CALF Harness **1.8.28**의 설치·업그레이드·호스트 훅 갱신·AI 연결 전환·선택적 정형 검증(PDD) 시 사용자가 직접 수행해야 하는 수동 절차를 정리합니다.
+이 매뉴얼은 CALF Harness **1.8.29**의 설치·업그레이드·호스트 훅 갱신·AI 연결 전환·선택적 정형 검증(PDD) 시 사용자가 직접 수행해야 하는 수동 절차를 정리합니다.
 
 ## Guides · 안내 문서
 
@@ -25,7 +25,7 @@ This manual documents CALF Harness **1.8.28** and the manual steps required afte
 
 ### 1.1 Verify SHA-256 Before Extraction · 압축 해제 전 SHA-256 검증
 
-Download the platform archive and `SHA256SUMS` from [GitHub Releases](https://github.com/VibePackr/CALF/releases/tag/v1.8.28). Compare digests before extracting.
+Download the platform archive and `SHA256SUMS` from [GitHub Releases](https://github.com/VibePackr/CALF/releases/tag/v1.8.29). Compare digests before extracting.
 
 ```sh
 # macOS
@@ -37,13 +37,13 @@ sha256sum -c SHA256SUMS
 
 ```powershell
 # Windows PowerShell
-Get-FileHash .\CALF-Harness-1.8.28-windows-x86_64.zip -Algorithm SHA256
+Get-FileHash .\CALF-Harness-1.8.29-windows-x86_64.zip -Algorithm SHA256
 Get-Content .\SHA256SUMS
 ```
 
 ### 1.2 Extract into a New Folder and Preserve Retained Data · 새 폴더 압축 해제 및 기존 데이터 보존
 
-- Extract the archive into a **new directory**. On Linux, use `tar -xzf CALF-Harness-1.8.28-linux-x86_64.tar.gz` to preserve executable permissions.
+- Extract the archive into a **new directory**. On Linux, use `tar -xzf CALF-Harness-1.8.29-linux-x86_64.tar.gz` to preserve executable permissions.
 - Check the existing records home with `calf task home`. Keep `CALF_WORK_HOME`, existing contracts, settings, and prior `versions/` binaries referenced by earlier tasks.
 
 - 압축 파일은 **새 폴더**에 풉니다. Linux에서는 실행 권한을 유지하도록 `tar -xzf`를 사용합니다.
@@ -67,7 +67,7 @@ If you invoke `calf` globally from `PATH`, update the symlink manually to the ph
 
 ```sh
 # macOS example (replace <sha> with the 12-char prefix returned by calf install)
-ln -sfn "$HOME/Library/Application Support/CALF/versions/1.8.28-<sha>/calf" "$HOME/.local/bin/calf"
+ln -sfn "$HOME/Library/Application Support/CALF/versions/1.8.29-<sha>/calf" "$HOME/.local/bin/calf"
 ```
 
 Linux와 macOS에서 전역 `calf` 명령을 쓰는 경우, `calf install` JSON 출력의 `binary` 경로로 심볼릭링크를 직접 갱신합니다.
@@ -122,9 +122,9 @@ Use physical absolute paths. Ordinary Claude chat, Cowork, and cloud sessions ar
 
 ```sh
 /absolute/calf install --root /absolute/native-calf --no-hooks
-/absolute/calf host prepare --root /absolute/claude-kit --revision 1.8.28-hosts.1 --core /absolute/calf --config /absolute/native-calf/config.json
+/absolute/calf host prepare --root /absolute/claude-kit --revision 1.8.29-hosts.1 --core /absolute/calf --config /absolute/native-calf/config.json
 /absolute/calf host inspect --settings /absolute/claude/settings.json
-/absolute/calf host apply --root /absolute/claude-kit --revision 1.8.28-hosts.1 --settings /absolute/claude/settings.json --expected-sha256 HASH_FROM_INSPECT
+/absolute/calf host apply --root /absolute/claude-kit --revision 1.8.29-hosts.1 --settings /absolute/claude/settings.json --expected-sha256 HASH_FROM_INSPECT
 ```
 
 After updating the connection, restart the Claude Code session. If `apply` is interrupted, inspect it without modifying settings:
@@ -192,6 +192,28 @@ calf doctor /absolute/workspace
 
 `calf doctor`는 AI를 호출하지 않고 기록 폴더, 연결 구성(`configured`), 검사 도구 존재 여부를 점검합니다.
 
+### 4.5 Optional Advice-Only Advisor · 선택형 자문 전용 Advisor 연결
+
+```sh
+calf task connect advisor status
+calf task connect advisor set <codex|antigravity|local|openai> [--mode on_stall|on_failure|review_only|on_stall_and_review] [--max-calls N] [--verify]
+calf task connect advisor clear
+```
+
+`advisor` records read-only `advisor_advice` (`authority: false`, no file edits or completion verdicts) and optionally separates `review` from the executor provider (`review_only` / `on_stall_and_review`). Saved jobs pin `advisor-connection.json` via `advisorConnectionHash`.
+
+`advisor`는 파일 편집이나 완료 판정 권한이 없는 `advisor_advice`(`authority: false`)만 기록하며, `review_only`·`on_stall_and_review` 모드에서는 `review` 단계를 실행기와 분리합니다. 제출된 작업은 `advisor-connection.json`의 해시를 `advisorConnectionHash`로 고정합니다.
+
+### 4.6 ReFold Journal Inspection · ReFold 저널 압축·복원 조회
+
+```sh
+calf task refold TASK_ID [--unfold SEQ:HASH ...]
+```
+
+Inspect folded prior-attempt memos (`plannedPaths`, redacted `checks` summaries, `review`, `adviceRef`, `memoDigest`) read-only, and optionally unfold exact `(seq, hash)` references for allowed kinds (`check`, `baseline_check`, `attempt_result`, `advisor_advice`). Mismatched hashes, cross-task references, and disallowed kinds fail closed.
+
+이전 시도의 압축 메모를 읽기 전용으로 조회하고, 허용된 기록 종류(`check`, `baseline_check`, `attempt_result`, `advisor_advice`)의 정확한 `(seq, hash)` 참조 원문을 마스킹·경계 크기로 복원합니다. 해시 불일치·타 태스크·비허용 종류는 fail-closed로 거부합니다.
+
 ---
 
 ## 5. PDD Proof Gate (`z3-smt` / Kani) Manual Execution and Optional Hook · PDD 증명 게이트 수동 실행 및 선택적 훅 연동
@@ -210,6 +232,10 @@ With external `z3` installed in any workspace:
 # Discover proof profiles only, or combined with project tests
 calf check-discover /absolute/workspace --proofs-only
 calf check-discover /absolute/workspace --with-proofs
+
+# Submit or run a task with opt-in z3-smt proof discovery (fails closed with no_proof_targets if proofs/*.smt2 is absent)
+calf task submit --with-proofs /absolute/workspace "Verify and update the module"
+calf task run --with-proofs /absolute/workspace "Verify and update the module"
 
 # Execute a pinned check profile JSON (exit 0: SATISFIED, 1: VIOLATED, 2: UNKNOWN)
 calf check-profile '{"workspace":"/absolute/workspace", ...}'
@@ -245,9 +271,9 @@ Optional `intent-guard.mjs` Stop hook mode is controlled via `INTENT_GUARD_PROOF
 
 ## 6. Post-Install Verification Checklist · 설치·업그레이드 직후 수동 검증 체크리스트
 
-1. Confirm binary version: `calf --version` outputs `"version":"1.8.28"`.
-2. Confirm active provider and `helper`: `calf task connect status` shows expected `selectedKind`, `helperExists: true`, and `helper` pointing to `1.8.28-<sha>`.
-3. Confirm workspace readiness: `calf doctor /absolute/workspace` reports `"version":"1.8.28"`, `records: "ready"`, `connection: "configured"`, `prepared: true`.
+1. Confirm binary version: `calf --version` outputs `"version":"1.8.29"`.
+2. Confirm active provider and `helper`: `calf task connect status` shows expected `selectedKind`, `helperExists: true`, and `helper` pointing to `1.8.29-<sha>`.
+3. Confirm workspace readiness: `calf doctor /absolute/workspace` reports `"version":"1.8.29"`, `records: "ready"`, `connection: "configured"`, `prepared: true`.
 4. Codex users: run `/hooks` inside Codex, approve updated hook definitions, and open a new Codex session.
 5. Antigravity users: open a new session and confirm `CALF Rust local history` appears.
 6. Formal verification users: run `calf check-discover <workspace> --proofs-only` or `proof_gate_validate.py` manually when high-risk modules or proof specs change.

@@ -1,11 +1,11 @@
-# Install CALF Harness 1.8.28
+# Install CALF Harness 1.8.29
 
 [Downloads](DOWNLOADS.md) · [Manual](MANUAL.md) · [한국어](INSTALL_KR.md)
 
-1. Download the Harness **1.8.28** archive for your OS and `SHA256SUMS` from [GitHub Releases](https://github.com/VibePackr/CALF/releases/tag/v1.8.28). Verify the archive digest before extracting:
+1. Download the Harness **1.8.29** archive for your OS and `SHA256SUMS` from [GitHub Releases](https://github.com/VibePackr/CALF/releases/tag/v1.8.29). Verify the archive digest before extracting:
    - macOS: `shasum -a 256 -c SHA256SUMS`
    - Linux: `sha256sum -c SHA256SUMS`
-   - Windows PowerShell: `Get-FileHash .\CALF-Harness-1.8.28-windows-x86_64.zip -Algorithm SHA256`
+   - Windows PowerShell: `Get-FileHash .\CALF-Harness-1.8.29-windows-x86_64.zip -Algorithm SHA256`
 2. Extract the **entire archive into a new directory**. On Linux, use `tar -xzf` to keep executable permissions.
 3. Verify the executable from the extracted directory:
    - macOS / Linux: `./calf --version` and `./calf --help`

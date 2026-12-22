@@ -1,11 +1,17 @@
-# CALF Harness 1.8.28 · Workbench 1.9.26
+# CALF Harness 1.8.29 · Workbench 1.9.26
 <!-- calf:current-release:start -->
-harness: 1.8.28
+harness: 1.8.29
 workbench: 1.9.26
 sdk: 0.2.11
 Release state: published
 Release channels: GitHub / GitLab
 <!-- calf:current-release:end -->
+
+## Harness 1.8.29 — ReFold journal folding, advice-only advisor, and task `--with-proofs`
+
+Harness adds bounded `ReFold` folding and exact-reference unfolding (`native/src/refold.rs`) over immutable task journals without adding external dependencies. During `repair`, prior attempts fold into compact memos (`plannedPaths`, redacted `checks` summaries carrying exact `(seq, hash)` pointers, `review`, `adviceRef`, and `memoDigest`, capped at 8 attempts and 16 KiB). Exact `(seq, hash)` references for allowed record kinds (`check`, `baseline_check`, `attempt_result`, `advisor_advice`) can be unfolded read-only via `calf task refold TASK_ID [--unfold SEQ:HASH ...]` or API `op: "refold"`; mismatched hashes, cross-task IDs, and disallowed kinds fail closed.
+
+An optional advice-only `advisor` provider (`calf task connect advisor [status|clear|set <codex|antigravity|local|openai> [--mode on_stall|on_failure|review_only|on_stall_and_review] [--max-calls N] [--verify]]`) records read-only `advisor_advice` (`authority: false`, no edit `actions` or completion authority) and optionally separates `review` from the executor provider. `advisor-connection.json` is pinned by `advisorConnectionHash` in `job.json` and rechecked across `runtime()`, `worker()`, `light_edit`, `recheck`, and `reconcile`. `calf task submit|run [--with-proofs] WORKSPACE REQUEST` enables opt-in `z3-smt` discovery alongside project tests and fails closed (`no_proof_targets`) if no `proofs/*.smt2` targets exist. Workbench 1.9.26 and SDK 0.2.11 are unchanged.
 
 ## Harness 1.8.28 — PDD proof gate hardening, connection validation, and Windows portability
 

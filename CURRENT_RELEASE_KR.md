@@ -1,11 +1,17 @@
-# CALF Harness 1.8.28 · Workbench 1.9.26
+# CALF Harness 1.8.29 · Workbench 1.9.26
 <!-- calf:current-release:start -->
-harness: 1.8.28
+harness: 1.8.29
 workbench: 1.9.26
 sdk: 0.2.11
 Release state: published
 Release channels: GitHub / GitLab
 <!-- calf:current-release:end -->
+
+## Harness 1.8.29 — ReFold 저널 압축·복원, 자문 전용 advisor 및 태스크 `--with-proofs`
+
+Harness에 외부 의존성 추가 없이 불변 저널 기반 `ReFold` 압축·복원(`native/src/refold.rs`)을 추가했습니다. `repair` 단계에서 이전 시도를 시도별 메모(`plannedPaths`, 정확한 `(seq, hash)` 포인터가 포함된 마스킹 `checks` 요약, `review`, `adviceRef`, `memoDigest`, 최대 8회·16 KiB)로 접어 전달합니다. 허용된 기록 종류(`check`, `baseline_check`, `attempt_result`, `advisor_advice`)의 정확한 `(seq, hash)` 참조는 `calf task refold TASK_ID [--unfold SEQ:HASH ...]` 또는 API `op: "refold"`로 읽기 전용 복원할 수 있으며, 해시 불일치·타 태스크·비허용 종류는 fail-closed로 거부합니다.
+
+선택형 자문 전용 `advisor` 연결(`calf task connect advisor [status|clear|set <codex|antigravity|local|openai> [--mode on_stall|on_failure|review_only|on_stall_and_review] [--max-calls N] [--verify]]`)은 편집 `actions`·완료 권한 없는 `advisor_advice`(`authority: false`)를 기록하고, 필요 시 `review` 모델을 실행기와 분리합니다. `advisor-connection.json`은 `job.json`의 `advisorConnectionHash`로 고정되어 `runtime()`, `worker()`, `light_edit`, `recheck`, `reconcile`에서 변조를 차단합니다. `calf task submit|run [--with-proofs] WORKSPACE REQUEST`는 프로젝트 검사와 함께 opt-in `z3-smt` 프로필 발견을 활성화하며, `proofs/*.smt2`가 없으면 `no_proof_targets`로 fail-closed 거부합니다. Workbench 1.9.26과 SDK 0.2.11은 변경하지 않았습니다.
 
 ## Harness 1.8.28 — PDD 증명 게이트 강화, 연결 검증 보완 및 Windows 이식성 수정
 

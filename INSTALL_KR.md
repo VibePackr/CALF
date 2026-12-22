@@ -1,11 +1,11 @@
-# CALF Harness 1.8.28 설치
+# CALF Harness 1.8.29 설치
 
 [다운로드](DOWNLOADS.md) · [매뉴얼](MANUAL.md) · [English](INSTALL.md)
 
-1. [GitHub Releases](https://github.com/VibePackr/CALF/releases/tag/v1.8.28)에서 운영체제에 맞는 Harness **1.8.28** 압축 파일과 `SHA256SUMS`를 내려받고, 압축을 풀기 전에 SHA-256을 확인합니다.
+1. [GitHub Releases](https://github.com/VibePackr/CALF/releases/tag/v1.8.29)에서 운영체제에 맞는 Harness **1.8.29** 압축 파일과 `SHA256SUMS`를 내려받고, 압축을 풀기 전에 SHA-256을 확인합니다.
    - macOS: `shasum -a 256 -c SHA256SUMS`
    - Linux: `sha256sum -c SHA256SUMS`
-   - Windows PowerShell: `Get-FileHash .\CALF-Harness-1.8.28-windows-x86_64.zip -Algorithm SHA256`
+   - Windows PowerShell: `Get-FileHash .\CALF-Harness-1.8.29-windows-x86_64.zip -Algorithm SHA256`
 2. **압축 파일 전체를 새 폴더에 풉니다.** Linux에서는 실행 권한 유지를 위해 `tar -xzf`를 사용합니다.
 3. 압축을 푼 폴더에서 실행 파일을 확인합니다.
    - macOS / Linux: `./calf --version`, `./calf --help`
