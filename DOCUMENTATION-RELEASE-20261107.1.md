@@ -20,15 +20,15 @@ Managed Repository, Navigator and Video packs use `+docs.1` identities so the ol
 
 ## Downloads / 다운로드
 
-- [CALF-Harness-1.8.8-linux-x86_64-docs.1.tar.gz](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF-Harness-1.8.8-linux-x86_64-docs.1.tar.gz)
-- [CALF-Harness-1.8.8-macos-arm64-docs.1.zip](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF-Harness-1.8.8-macos-arm64-docs.1.zip)
-- [CALF-Harness-1.8.8-windows-x86_64-docs.1.zip](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF-Harness-1.8.8-windows-x86_64-docs.1.zip)
-- [CALF-Host-Connections-1.8.8-hosts.1-docs.1.zip](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF-Host-Connections-1.8.8-hosts.1-docs.1.zip)
-- [CALF-SDK-0.2.2-docs.1.zip](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF-SDK-0.2.2-docs.1.zip)
-- [CALF-Workbench-1.9.3-linux-x86_64-docs.1.tar.gz](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF-Workbench-1.9.3-linux-x86_64-docs.1.tar.gz)
-- [CALF-Workbench-1.9.3-macos-arm64-docs.1.zip](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF-Workbench-1.9.3-macos-arm64-docs.1.zip)
-- [CALF-Workbench-1.9.3-windows-x86_64-docs.1.zip](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF-Workbench-1.9.3-windows-x86_64-docs.1.zip)
-- [CALF_mannual-docs.1.html](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/CALF_mannual-docs.1.html)
-- [DOCS-20261107.1-VERIFICATION.json](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/DOCS-20261107.1-VERIFICATION.json)
+- [CALF-Harness-1.8.8-linux-x86_64-docs.1.tar.gz](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF-Harness-1.8.8-linux-x86_64-docs.1.tar.gz)
+- [CALF-Harness-1.8.8-macos-arm64-docs.1.zip](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF-Harness-1.8.8-macos-arm64-docs.1.zip)
+- [CALF-Harness-1.8.8-windows-x86_64-docs.1.zip](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF-Harness-1.8.8-windows-x86_64-docs.1.zip)
+- [CALF-Host-Connections-1.8.8-hosts.1-docs.1.zip](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF-Host-Connections-1.8.8-hosts.1-docs.1.zip)
+- [CALF-SDK-0.2.2-docs.1.zip](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF-SDK-0.2.2-docs.1.zip)
+- [CALF-Workbench-1.9.3-linux-x86_64-docs.1.tar.gz](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF-Workbench-1.9.3-linux-x86_64-docs.1.tar.gz)
+- [CALF-Workbench-1.9.3-macos-arm64-docs.1.zip](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF-Workbench-1.9.3-macos-arm64-docs.1.zip)
+- [CALF-Workbench-1.9.3-windows-x86_64-docs.1.zip](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF-Workbench-1.9.3-windows-x86_64-docs.1.zip)
+- [CALF_mannual-docs.1.html](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/CALF_mannual-docs.1.html)
+- [DOCS-20261107.1-VERIFICATION.json](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/DOCS-20261107.1-VERIFICATION.json)
 
-[SHA-256](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/DOCS-20261107.1-SHA256SUMS) · [Verification / 검증 범위](https://github.com/VibePakcr/CALF/releases/download/docs-20261107.1/DOCS-20261107.1-VERIFICATION.json)
+[SHA-256](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/DOCS-20261107.1-SHA256SUMS) · [Verification / 검증 범위](https://github.com/VibePackr/CALF/releases/download/docs-20261107.1/DOCS-20261107.1-VERIFICATION.json)

@@ -2,7 +2,7 @@
 
 # 작업 주의 목록: 현재 관측 규칙
 
-[English](WORK_ATTENTION_HARDENING.md) · [기존 검증 기록](WORK_ATTENTION.md)
+[English](WORK_ATTENTION_HARDENING.md)
 
 하네스 1.8.19·워크벤치 1.9.16의 후속 변경입니다. 설치본을 전환하거나 실행을 승인하지 않으며, 기존 검증 기록을 대체하지 않습니다.
 

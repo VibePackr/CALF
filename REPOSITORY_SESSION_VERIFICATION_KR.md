@@ -1,6 +1,6 @@
 # 새 Codex 세션에서 확인한 내장 Repository Intelligence
 
-[English](REPOSITORY_SESSION_VERIFICATION.md) · [검증 결과 JSON](REPOSITORY_SESSION_VERIFICATION.json) · [CALF 다운로드](https://github.com/VibePakcr/CALF/releases/latest)
+[English](REPOSITORY_SESSION_VERIFICATION.md) · [검증 결과 JSON](REPOSITORY_SESSION_VERIFICATION.json) · [CALF 다운로드](https://github.com/VibePackr/CALF/releases/latest)
 
 2026년 11월 11일 확인, 11월 12일 공개. 하네스 **1.8.15**, Workbench **1.9.11**, SDK **0.2.8** 기준입니다.
 

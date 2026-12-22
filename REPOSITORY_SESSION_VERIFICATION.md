@@ -1,6 +1,6 @@
 # A fresh Codex session with built-in Repository Intelligence
 
-[한국어](REPOSITORY_SESSION_VERIFICATION_KR.md) · [Machine-readable result](REPOSITORY_SESSION_VERIFICATION.json) · [Download CALF](https://github.com/VibePakcr/CALF/releases/latest)
+[한국어](REPOSITORY_SESSION_VERIFICATION_KR.md) · [Machine-readable result](REPOSITORY_SESSION_VERIFICATION.json) · [Download CALF](https://github.com/VibePackr/CALF/releases/latest)
 
 Observed on 11 November 2026; published on 12 November 2026. Harness **1.8.15**, Workbench **1.9.11**, SDK **0.2.8**.
 

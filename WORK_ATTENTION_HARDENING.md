@@ -1,6 +1,6 @@
 # Work attention: current observation rules
 
-[한국어](WORK_ATTENTION_HARDENING_KR.md) · [Original qualification](WORK_ATTENTION.md)
+[한국어](WORK_ATTENTION_HARDENING_KR.md)
 
 These changes ship in Harness 1.8.19 and Workbench 1.9.16. They do not switch an installed runtime, approve execution or replace previous qualification records.
 

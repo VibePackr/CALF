@@ -117,4 +117,4 @@ all original telemetry or a live-model accuracy benchmark. Check the release's
 Extract into a new folder or use Workbench Updates. Keep the complete records
 home and existing task runtimes. Linked work continues in its original host.
 
-[한국어](WORKFLOW_HARDENING_KR.md) · [Manual](https://calf.vibepackr.com/manual/?lang=en#workflow-hardening)
+[한국어](WORKFLOW_HARDENING_KR.md) · [Manual](MANUAL.md)

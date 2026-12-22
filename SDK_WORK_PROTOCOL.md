@@ -56,7 +56,7 @@ On Windows use absolute native `calf.exe`, interpreter and records paths. Inputs
 | `recheck(work=...)` | Check an existing candidate again without running its producer. |
 | `adopt(work=..., digest=...)` | Select the exact current validated version. |
 
-See [schema](https://github.com/VibePakcr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), [runnable client](https://github.com/VibePakcr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), [Python executor](https://github.com/VibePakcr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), [Node executor](https://github.com/VibePakcr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), [independent validator](https://github.com/VibePakcr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), and [HTTP bridge](https://github.com/VibePakcr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip).
+See [schema](https://github.com/VibePackr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), [runnable client](https://github.com/VibePackr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), [Python executor](https://github.com/VibePackr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), [Node executor](https://github.com/VibePackr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), [independent validator](https://github.com/VibePackr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip), and [HTTP bridge](https://github.com/VibePackr/CALF/releases/download/sdk-v0.2.2/CALF-SDK-0.2.2.zip).
 
 ## Runtime adapter contract
 

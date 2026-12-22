@@ -19,7 +19,7 @@ A small integration layer for **CALF Harness 1.8.7–1.8.18** and the native cor
 
 Qualification details for the native cores and SDK are in `VERIFICATION.json` in the archive. Runtime tests use real Python/Node processes and a loopback HTTP service; no new live AI-service benchmark is claimed.
 
-[Download SDK 0.2.11](https://github.com/VibePakcr/CALF/releases/tag/sdk-v0.2.11). One portable source archive includes this SDK, English/Korean guides, both protocol documents, examples and the test runner. Install a matching CALF native release separately; the SDK archive contains no core runtime.
+[Download SDK 0.2.11](https://github.com/VibePackr/CALF/releases/tag/sdk-v0.2.11). One portable source archive includes this SDK, English/Korean guides, both protocol documents, examples and the test runner. Install a matching CALF native release separately; the SDK archive contains no core runtime.
 
 ## Start with existing records
 
@@ -166,7 +166,7 @@ With Harness 1.8.10 / Workbench 1.9.5, use `client.registered_tasks(workspace)` 
 
 ## Claude connection kit (0.2.4)
 
-Host lifecycle handling and setup now run in the Rust core. The nine Claude events, batch reconciliation, registered-check receipts and side-by-side setup are qualified with synthetic processes on macOS, Windows and Linux. Fresh Claude app sessions on Windows/Linux are not claimed. Python and Node remain optional, thin SDK clients. [Host setup](hosts/README.md) · [Claude approval and status](hosts/claude/README.md).
+Host lifecycle handling and setup now run in the Rust core. The nine Claude events, batch reconciliation, registered-check receipts and side-by-side setup are qualified with synthetic processes on macOS, Windows and Linux. Fresh Claude app sessions on Windows/Linux are not claimed. Python and Node remain optional, thin SDK clients. [Host setup](hosts/README.md) · [Claude approval and status](../CLAUDE_CONNECTION.md).
 
 ## MCP tool policies (0.2.7)
 

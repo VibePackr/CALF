@@ -21,13 +21,13 @@ Other domains can supply cell plans and native check bindings through this inter
 ## Try the preview
 
 1. Extract the new native package into a new folder. Keep your existing records home, contracts, settings, previous binaries and task runtimes.
-2. Download the [Repository context pack](https://github.com/VibePakcr/CALF-Extensions/releases/tag/repository-v0.1.2-preview.5) separately. Follow its [project registration guide](https://github.com/VibePakcr/CALF-Extensions/blob/main/docs/REPOSITORY_CONTEXT.md), selecting the new native executable.
+2. Download the [Repository context pack](https://github.com/VibePackr/CALF-Extensions/releases/tag/repository-v0.1.2-preview.5) separately. Follow its [project registration guide](https://github.com/VibePackr/CALF-Extensions/blob/main/docs/REPOSITORY_CONTEXT.md), selecting the new native executable.
 3. Register each project's history, module map and lane plan once. The context CLI then discovers that registration from the working directory. Use the complete installed CLI prefix, or a local wrapper created during setup, in the host's startup instruction.
 4. Use `resume` to retrieve the selected lane, exact declared references, recent metadata and current gate in one call. Unregistered projects return `UNBOUND`.
 
 Installed supervision hooks keep their existing pinned runtime. The local qualification retained the 1.8.8 hooks and added a versioned 1.8.9 GCN context runtime. Changing a host's hook definitions or trust remains a separate host operation. The existing Host Connections 1.8.8 companion remains version-specific.
 
-Download and open the [illustrated manual](https://github.com/VibePakcr/CALF/releases/download/gcn-20261109-preview.1/CALF_GCN_manual.html) locally. It covers the native packages with an EN/KR switch. Existing screenshots retain their original capture labels.
+Download and open the [illustrated manual](https://github.com/VibePackr/CALF/releases/download/gcn-20261109-preview.1/CALF_GCN_manual.html) locally. It covers the native packages with an EN/KR switch. Existing screenshots retain their original capture labels.
 
 ## Common interfaces
 

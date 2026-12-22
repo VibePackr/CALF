@@ -41,7 +41,7 @@ Harness에 opt-in `schema: 4` / `kind: "z3-smt"` 검사 프로필(`calf check-di
 
 Git Graph는 기존의 로컬 커밋·브랜치 보기입니다. 병합, 로컬 변경, 충돌, 분리된 HEAD, 로컬 추적 참조의 앞섬·뒤처짐을 표시하며 최근 커밋 최대 20개를 조회합니다. fetch나 저장소 변경은 수행하지 않습니다. 파일 의존 관계 그래프는 별도 보기이며 이번 변경에 포함하지 않습니다.
 
-1.9.25의 Updates를 사용하거나 1.9.26을 새 폴더에 풀고 기존 기록 위치를 유지하세요. 이전 설치본과 롤백을 보존합니다. Harness 1.8.25와 SDK 0.2.11은 변경하지 않습니다. [업데이트 안내](UPDATE.md) · [온라인 매뉴얼](https://calf.vibepackr.com/manual/?lang=ko#workspace-graphs).
+1.9.25의 Updates를 사용하거나 1.9.26을 새 폴더에 풀고 기존 기록 위치를 유지하세요. 이전 설치본과 롤백을 보존합니다. Harness 1.8.25와 SDK 0.2.11은 변경하지 않습니다. [업데이트 안내](UPDATE.md) · [온라인 매뉴얼](MANUAL.md).
 
 
 
@@ -53,7 +53,7 @@ Updates에는 **실행 중인 버전**, **검증된 새 업데이트 후보 최�
 
 자동 다운로드나 자동 버전 전환은 없습니다. 기록·계약·설정·감사 이력·작업별 고정 런타임을 보존하며, 보관 목록 조회는 기존 로컬 항목 32개 한도를 유지합니다. Harness 1.8.25와 SDK 0.2.11은 변경하지 않습니다.
 
-1.9.24의 Updates를 사용하거나 1.9.25를 새 폴더에 풀고 기존 기록 위치를 유지하세요. [업데이트 안내](UPDATE.md) · [온라인 매뉴얼](https://calf.vibepackr.com/manual/?lang=ko#update-view).
+1.9.24의 Updates를 사용하거나 1.9.25를 새 폴더에 풀고 기존 기록 위치를 유지하세요. [업데이트 안내](UPDATE.md) · [온라인 매뉴얼](MANUAL.md).
 
 
 
@@ -65,7 +65,7 @@ Updates에는 **실행 중인 버전**, **검증된 새 업데이트 후보 최�
 
 기존 기록을 읽는 화면 개선입니다. 별도 실행 엔진·작업 DB·자동 승인·원격 승인·호스트 작업 제어를 추가하지 않습니다. 이전 기록과 작업별 고정 런타임을 보존하며 Harness 1.8.25와 SDK 0.2.11은 유지합니다.
 
-Workbench 1.9.23의 Updates를 사용하거나 1.9.24를 새 폴더에 풀고 기존 기록 위치를 유지하세요. [화면 안내](WORK_STATE_VIEW_KR.md) · [온라인 매뉴얼](https://calf.vibepackr.com/manual/?lang=ko#work-state).
+Workbench 1.9.23의 Updates를 사용하거나 1.9.24를 새 폴더에 풀고 기존 기록 위치를 유지하세요. [화면 안내](WORK_STATE_VIEW_KR.md) · [온라인 매뉴얼](MANUAL.md).
 
 ## Previous releases / 과거 릴리즈
 
@@ -76,7 +76,7 @@ Workbench 1.9.23의 Updates를 사용하거나 1.9.24를 새 폴더에 풀고 �
 
 호스트 감사 로그가 새 기록으로 64MiB를 넘기 전에 자동 회전합니다. 이전 기록은 크기·SHA-256 영수증과 함께 콜드로그로 보관합니다. 작성자는 OS 잠금을 공유하며, 감사 저장에 실패한 이벤트는 처리 완료로 표시하지 않습니다.
 
-CLI와 공통 API의 `calf evaluation`·`calf events`로 사용합니다. [사용법과 필드](WORKFLOW_HARDENING_KR.md) · [온라인 매뉴얼](https://calf.vibepackr.com/manual/?lang=ko#workflow-hardening). SDK 0.2.11은 유지합니다.
+CLI와 공통 API의 `calf evaluation`·`calf events`로 사용합니다. [사용법과 필드](WORKFLOW_HARDENING_KR.md) · [온라인 매뉴얼](MANUAL.md). SDK 0.2.11은 유지합니다.
 
 Workbench 1.9.22의 Updates를 사용하거나 1.9.23을 새 폴더에 푸세요. 기존 기록 폴더와 작업별 고정 실행기는 유지하며, 연결 작업은 원래 호스트에서 계속됩니다.
 

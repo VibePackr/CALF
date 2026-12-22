@@ -137,4 +137,4 @@ CALF의 기존 Rust 코어·작업 계약·HTML 저널을 확장합니다. 기�
 
 이번 기능은 Rust 코어의 CLI·공통 API로 사용합니다. 별도 그래픽 워크플로 편집기를 추가하지 않습니다. 새 폴더에 설치하거나 Workbench Updates를 사용하고 기존 기록 폴더·계약·설정·고정 실행기를 유지하세요. 연결된 작업은 원래 호스트에서 계속됩니다.
 
-[English](WORKFLOW_HARDENING.md) · [매뉴얼](https://calf.vibepackr.com/manual/?lang=ko#workflow-hardening)
+[English](WORKFLOW_HARDENING.md) · [매뉴얼](MANUAL.md)

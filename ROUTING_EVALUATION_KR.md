@@ -120,4 +120,4 @@ calf evaluation < routing.json
 
 토큰은 공급자 보고값이며 금액은 3개 과제의 공개 Standard API 단가 환산치입니다. 미보고 캐시 쓰기·서비스 등급 배수·구독 크레딧 과금은 포함하지 않으며 실제 청구액은 미확인입니다. 서버 부하·서비스 등급·캐시 상태를 통제하지 않은 모델당 3개 단일 시도이므로 일반 성능 순위나 반복 가능한 절감률을 뜻하지 않습니다. 생성된 선택 함수를 실행한 필수·금지 선택 4건도 통과했으며 실제 호스트 스킬 호출의 증명은 아닙니다.
 
-[English and official rate sources](ROUTING_EVALUATION.md#real-model-pilot) · [검증 범위](https://github.com/VibePakcr/CALF/releases/download/v1.9.21/ROUTING-LANE-VERIFICATION.json)
+[English and official rate sources](ROUTING_EVALUATION.md#real-model-pilot) · [검증 범위](https://github.com/VibePackr/CALF/releases/download/v1.9.21/ROUTING-LANE-VERIFICATION.json)

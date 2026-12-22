@@ -21,13 +21,13 @@ GCN(Group Coordination Node)과 MCL(Merge and Coordination Layer)을 **하네스
 ## 프리뷰 사용
 
 1. 새 네이티브 패키지를 새 폴더에 풉니다. 기존 기록 전체·계약·설정·이전 바이너리·작업 실행기는 보존하세요.
-2. [Repository 맥락 조회 팩](https://github.com/VibePakcr/CALF-Extensions/releases/tag/repository-v0.1.2-preview.5)을 별도로 받습니다. [프로젝트 연결 안내](https://github.com/VibePakcr/CALF-Extensions/blob/main/docs/REPOSITORY_CONTEXT_KR.md)에서 새 네이티브 실행 파일을 지정하세요.
+2. [Repository 맥락 조회 팩](https://github.com/VibePackr/CALF-Extensions/releases/tag/repository-v0.1.2-preview.5)을 별도로 받습니다. [프로젝트 연결 안내](https://github.com/VibePackr/CALF-Extensions/blob/main/docs/REPOSITORY_CONTEXT_KR.md)에서 새 네이티브 실행 파일을 지정하세요.
 3. 프로젝트마다 기록·모듈 분류·레인을 한 번 등록합니다. 이후에는 작업 폴더에서 연결 정보를 찾습니다. 설치한 CLI의 전체 호출부 또는 설치 때 만든 로컬 명령을 호스트 시작 지침에 넣습니다.
 4. `resume`를 실행하면 선택한 레인·지정 원본 기록·최근 메타데이터·현재 게이트를 한 번에 받습니다. 등록하지 않은 프로젝트는 `UNBOUND`를 반환합니다.
 
 설치된 감독 훅은 기존에 고정한 실행기를 유지합니다. 이번 로컬 검증에서는 1.8.8 훅을 보존하면서 맥락 조회용 1.8.9 코어를 별도 버전 경로에 연결했습니다. 호스트의 훅 정의나 신뢰 설정 변경은 해당 호스트의 별도 절차를 따릅니다. 기존 Host Connections 1.8.8 패키지도 해당 버전용으로 유지합니다.
 
-[스크린샷 매뉴얼](https://github.com/VibePakcr/CALF/releases/download/gcn-20261109-preview.1/CALF_GCN_manual.html)을 내려받아 로컬에서 열면 EN/KR 전환을 사용할 수 있습니다. 기존 스크린샷의 촬영 버전 표기는 유지했습니다.
+[스크린샷 매뉴얼](https://github.com/VibePackr/CALF/releases/download/gcn-20261109-preview.1/CALF_GCN_manual.html)을 내려받아 로컬에서 열면 EN/KR 전환을 사용할 수 있습니다. 기존 스크린샷의 촬영 버전 표기는 유지했습니다.
 
 ## 공통 인터페이스
 
